@@ -1,0 +1,116 @@
+/* Box.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+.card{
+    background-color: #f5f5f5;
+     border: none;
+}
+
+
+.subtitle {
+     text-align: center;
+     font-size: 1.5rem;
+     color: #cda45e;
+      
+  font-family: "Allura", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.title{
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}
+.heading{
+    position: relative;
+}
+.heading .title::before,
+ .heading .title::after {
+  content: "";
+  position: absolute;
+  width: 40%;          /* xətti 40% enində etdim */
+  left: 30%;           /* solundan 30% boşluq – xətt ortalanmış halda */
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #1f1d1d, transparent);
+}
+
+ .title::before {
+  top: 0;
+}
+
+ .title::after {
+  bottom: 0;
+}
+
+
+/* Card hover effekti */
+.card-hover:hover {
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  transition: box-shadow 0.3s ease;
+}
+
+/* Card price rəngi */
+
+.ouldPrice{
+font-size: 1rem;
+color: #cda45e;
+text-decoration: line-through;
+}
+.btn-price {
+   text-decoration: none;
+   font-size: 1.5rem;
+  color: #cda45e;
+}
+
+/* Button: borderless, sadə yazı */
+.card-body button.btn-outline-primary {
+  border: none;
+  background: transparent;
+    color: inherit;
+  padding: 0;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+}
+
+/* Button hover: altından xət */
+.card-body button.btn-outline-primary:hover {
+  color: #cda45e;
+}
+
+.card-body button.btn-outline-primary::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  margin-top: 2px;
+  right: 0;
+  background: #cda45e;
+  transition: width 0.3s ease;
+  -webkit-transition: width 0.3s ease;
+}
+
+.card-body button.btn-outline-primary:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+
+.card-img-top{
+   
+overflow: hidden;
+ 
+}
+.card-img-top img:hover{
+ transform: scale(1.07);
+  transition: transform 0.5s ease, filter 0.5s ease;
+  filter: brightness(1.1);
+  cursor: pointer;
+}

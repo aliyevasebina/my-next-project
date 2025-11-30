@@ -1,0 +1,304 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+
+
+.page-heading {
+  background-image: url('/images/menu-bg.jpg'); /* şəkilin yolu */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* parallax effekti */
+  height: 70vh; /* səhifənin 80%-ni tutsun */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  
+}
+
+.page-heading::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* qaralma effekti */
+}
+
+
+.page-heading h1 {
+  position: relative;
+  z-index: 10;
+  font-family: 'Playfair Display', serif; /* Cristiano saytı serif font istifadə edir */
+  /* font-size: 2rem; */
+   width: 18rem;
+    padding: 8px;
+  color: #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.5);
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); 
+     background: #0000002b;
+         animation: 750ms fadeUp 0ms 
+ease-out forwards;
+    text-align: center;
+       -webkit-backdrop-filter: blur(32px);
+    backdrop-filter: blur(32px);
+  font-size: clamp(1.375rem, 1rem + 1.875vw, 3.25rem);
+  border: 4px solid  #0000007e;
+}
+
+.page-heading-salads {
+  background-image: url('/images/salads.jpg'); /* şəkilin yolu */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* parallax effekti */
+  height: 40vh; /* səhifənin 80%-ni tutsun */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  
+}
+
+@media (max-width: 768px) {
+  .page-heading h1 {
+    font-size: 2.5rem;
+  }
+}
+ .menu{
+  display: flex;
+  align-items: center;
+   height:250vh;
+ }
+/* =======================salads================ */
+ .page-heading-salads::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); /* qaralma effekti */
+}
+
+
+.page-heading-salads h1 {
+  position: relative;
+  z-index: 10;
+  font-family: 'Playfair Display', serif; /* Cristiano saytı serif font istifadə edir */
+   width: 18rem;
+    padding: 8px;
+  color: #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.5);
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); 
+     background: #0000002b;
+         animation: 750ms fadeUp 0ms 
+ease-out forwards;
+    text-align: center;
+       -webkit-backdrop-filter: blur(32px);
+    backdrop-filter: blur(32px);
+  font-size: clamp(1.375rem, 1rem + 1.875vw, 3.25rem);
+  border: 4px solid  #0000007e;
+}
+
+
+/* ===========================pizza====================== */
+
+
+.page-heading-pizza {
+  background-image: url('/images/pizza.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+  height: 40vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  
+}
+.page-heading-pizza h1 {
+  position: relative;
+  z-index: 10;
+  font-family: 'Playfair Display', serif;
+   width: 18rem;
+    padding: 8px;
+  color: #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.5);
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); 
+     background: #0000002b;
+         animation: 750ms fadeUp 0ms 
+ease-out forwards;
+    text-align: center;
+       -webkit-backdrop-filter: blur(32px);
+    backdrop-filter: blur(32px);
+  font-size: clamp(1.375rem, 1rem + 1.875vw, 3.25rem);
+  border: 4px solid  #0000007e;
+}
+ .page-heading-pizza::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); 
+}
+
+
+
+/* ============================burgers================== */
+
+.page-heading-burgers {
+  background-image: url('/images/burger.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+    height: 40vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  
+}
+.page-heading-burgers h1 {
+  position: relative;
+  z-index: 10;
+  font-family: 'Playfair Display', serif; 
+   width: 18rem;
+    padding: 8px;
+  color: #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.5);
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); 
+     background: #0000002b;
+         animation: 750ms fadeUp 0ms 
+ease-out forwards;
+    text-align: center;
+       -webkit-backdrop-filter: blur(32px);
+    backdrop-filter: blur(32px);
+  font-size: clamp(1.375rem, 1rem + 1.875vw, 3.25rem);
+  border: 4px solid  #0000007e;
+}
+ .page-heading-burgers::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+
+
+/*--------------------------sushi------------ */
+.page-heading-sushi {
+  background-image: url('/images/sushi.jpg');
+  height: 40vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  
+}
+.page-heading-sushi h1 {
+  position: relative;
+  z-index: 10;
+  font-family: 'Playfair Display', serif; 
+   width: 18rem;
+    padding: 8px;
+  color: #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.5);
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); 
+     background: #0000002b;
+         animation: 750ms fadeUp 0ms 
+ease-out forwards;
+    text-align: center;
+       -webkit-backdrop-filter: blur(32px);
+    backdrop-filter: blur(32px);
+  font-size: clamp(1.375rem, 1rem + 1.875vw, 3.25rem);
+  border: 4px solid  #0000007e;
+}
+ .page-heading-sushi::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); 
+}
+
+
+
+/* ========================Dinner ================*/
+.page-heading-dinner {
+  background-image: url('/images/dinner.jpg');
+  height: 40vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  
+}
+.page-heading-dinner h1 {
+  position: relative;
+  z-index: 10;
+  font-family: 'Playfair Display', serif; 
+   width: 18rem;
+    padding: 8px;
+  color: #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.5);
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); 
+     background: #0000002b;
+         animation: 750ms fadeUp 0ms 
+ease-out forwards;
+    text-align: center;
+       -webkit-backdrop-filter: blur(32px);
+    backdrop-filter: blur(32px);
+  font-size: clamp(1.375rem, 1rem + 1.875vw, 3.25rem);
+  border: 4px solid  #0000007e;
+}
+ .page-heading-dinner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); 
+}
+
+.category-bar {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 8px 16px;
+  border: 1px solid #c0392b;
+  background: transparent;
+  color: #c0392b;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+  background: #c0392b;
+  color: #fff;
+}

@@ -1,0 +1,323 @@
+/* =======================
+   NORMAL HEADER (TRANSPARENT)
+   ======================= */
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 0;
+  background: transparent;
+  transition: all 0.4s ease;
+  z-index: 11000;
+}
+
+/* LOGO + LINKS + ICONS default olaraq ağdır */
+.header .site-logo,
+.header .site-logo .title,
+.header .site-logo .tag,
+.header .header-right,
+.header .header-right span,
+.header .white {
+  color: #fff !important;
+}
+
+
+/* =======================
+   SCROLL OLANDA
+   ======================= */
+.header.scrolled {
+  background: rgba(0, 0, 0, 0.92); /* Tünd fon */
+  /* backdrop-filter: blur(8px);       Blur effekti Cristiano restoranı kimi */
+  padding: 14px 0;
+  transition: all 0.35s ease;
+}
+
+/* Scroll olanda da yazılar açıq qalsın */
+.header.scrolled .site-logo,
+.header.scrolled .site-logo .title,
+.header.scrolled .site-logo .tag,
+.header.scrolled .header-right,
+.header.scrolled .header-right span,
+.header.scrolled .white,
+.header.scrolled .cart {
+  color: #ffffff !important;
+}
+
+
+/* =======================
+   HEADER LAYOUT
+   ======================= */
+.header-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  flex: 1;
+  text-align: center;
+}
+
+.site-logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* Scroll-dan asılı olmayaraq logo rəngi ağ olacaq */
+.site-logo .title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.site-logo .tag {
+  font-size: 0.6rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  background: linear-gradient(90deg, #cda45e 0%, #fff 50%, #d4af37 100%);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* CART İKONU */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #fff;
+}
+
+.cart {
+  color: #fff;
+  font-size: 1.4rem;
+}
+
+
+/* BURGER ICON */
+.white {
+  color: #fff !important;
+  font-size: 2rem;
+}
+
+
+/* =======================
+   OVERLAY (hamburger content)
+   ======================= */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: rgba(0, 0, 0, 0.95);
+  overflow: hidden;
+  transition: height 0.4s ease;
+  z-index: 10000;
+}
+
+.overlay.open {
+  height: 100vh;
+}
+
+/* .overlay-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 100px 40px;
+  color: #fff;
+  gap: 30px;
+} */
+
+/* =========================
+   OVERLAY BACKGROUND
+   ========================= */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: rgba(0, 0, 0, 0.97);
+  overflow: hidden;
+  transition: height 0.4s ease;
+  z-index: 10000;
+}
+
+.overlay.open {
+  height: 100vh;
+}
+
+/* =========================
+   OVERLAY CONTENT
+   ========================= */
+.overlay-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 80px 50px;
+  gap: 40px;
+  color: #fff;
+  width: 100%;
+}
+
+/* =========================
+   MENU LIST
+   ========================= */
+.overlay-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* -------------------------
+   MENU ITEM STYLE
+   ------------------------- */
+.overlay-nav li {
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  position: relative;
+  cursor: pointer;
+  padding-bottom: 6px;
+  color: #ffffffd0;
+  transition: color 0.3s ease;
+  
+}
+.overlay-nav li a{
+   text-decoration: none;
+     border-bottom: none;
+  color: white;
+   
+ }
+
+/* -------------------------
+   UNDERLINE EFFECT (Cristiano Style)
+   ------------------------- */
+.overlay-nav li::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background-color: #cda45e; /* Qızılı xətt */
+  transition: width 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.overlay-nav li:hover {
+  color: #fff;
+}
+
+.overlay-nav li:hover::after {
+  width: 40%;
+}
+
+/* =========================
+   TEXT & SOCIALS
+   ========================= */
+.overlay-text {
+  font-size: 0.8rem;
+  line-height: 1.6rem;
+  opacity: 0.7;
+}
+
+.overlay-social {
+  display: flex;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+
+
+@media (max-width: 1024px) {
+  .header-container {
+    width: 92%;
+  }
+
+  .site-logo .title {
+    font-size: 1.1rem;
+  }
+
+  .site-logo .tag {
+    font-size: 0.55rem;
+    letter-spacing: 4px;
+  }
+
+  .header-right span {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 0;
+  }
+
+  .header-container {
+    width: 90%;
+  }
+
+  /* LOGO */
+  .site-logo .title {
+    font-size: 1rem;
+  }
+
+  .site-logo .tag {
+    font-size: 0.5rem;
+    letter-spacing: 3px;
+  }
+
+  /* CART */
+  .header-right {
+    gap: 10px;
+  }
+
+  .cart {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 480px) {
+  .site-logo .title {
+    font-size: 0.9rem;
+  }
+
+  .site-logo .tag {
+    font-size: 0.45rem;
+    letter-spacing: 2px;
+  }
+
+  .header-right span {
+    display: none; /* $0.00 gizlənsin */
+  }
+
+  .cart {
+    font-size: 1.1rem;
+  }
+}
+/* =========================
+   CART COUNT (səbət iconunun üstündəki rəqəm)
+   ========================= */
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background-color: red;  /* qırmızı rəng */
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  z-index: 10;
+}

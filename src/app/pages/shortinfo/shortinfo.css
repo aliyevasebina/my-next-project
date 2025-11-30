@@ -1,0 +1,30 @@
+
+.short-info-container{
+background: url(/public/images/noise.jpg);
+width: 100%;
+   background-color: oklch(19.067% 0.02601 247.068);
+   background-color: #0a151f;
+  align-items: center;
+  color: white;
+    letter-spacing: 1px;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.short-info-alignfull{
+display: flex;
+justify-content: center;
+ align-items: center;
+  height: 220px;
+ 
+
+}
+.short-info-alignfull h2{
+position: absolute;
+ font-size: 2.8rem;
+  color: white;
+  font-family: "Allura", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
